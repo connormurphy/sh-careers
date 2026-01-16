@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Roles - Superhuman</title>
+    <meta name="description" content="Join our journey. Explore open roles at Superhuman across Engineering, Marketing, Product, and Design teams.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">
+                    <svg width="168" height="24" viewBox="0 0 168 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <text x="0" y="18" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#241013">SUPERHUMAN</text>
+                    </svg>
+                </div>
+                <div class="nav-links">
+                    <button class="nav-link">
+                        <span>Products</span>
+                        <svg width="9" height="9" viewBox="0 0 9 9" fill="none">
+                            <path d="M4.5 6L1.5 3L7.5 3L4.5 6Z" fill="#241013"/>
+                        </svg>
+                    </button>
+                    <a href="#" class="nav-link">Enterprise</a>
+                    <a href="#" class="nav-link">Pricing</a>
+                    <a href="#" class="nav-link">Contact us</a>
+                </div>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-cta-link">Log in</a>
+                <button class="nav-cta-button">Sign up it's free</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h1 class="page-title">Open Roles</h1>
+
+        <!-- Filters -->
+        <div class="filters">
+            <div class="filter-field">
+                <label for="team-filter">Team</label>
+                <div class="select-wrapper">
+                    <select id="team-filter" class="filter-select" aria-label="Filter by team">
+                        <option value="all">All teams</option>
+                        <option value="engineering">Engineering</option>
+                        <option value="marketing">Marketing</option>
+                        <option value="product">Product</option>
+                        <option value="design">Design</option>
+                    </select>
+                    <svg class="select-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M10 12L6 8L14 8L10 12Z" fill="#73716D"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="filter-field">
+                <label for="location-filter">Location</label>
+                <div class="select-wrapper">
+                    <select id="location-filter" class="filter-select" aria-label="Filter by location">
+                        <option value="all">All locations</option>
+                    </select>
+                    <svg class="select-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M10 12L6 8L14 8L10 12Z" fill="#73716D"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="filter-field">
+                <label for="search-filter">Search</label>
+                <div class="search-wrapper">
+                    <svg class="search-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="6" stroke="#73716D" stroke-width="2"/>
+                        <path d="M14.5 14.5L19 19" stroke="#73716D" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <input type="text" id="search-filter" class="filter-input" placeholder="Search open positions" aria-label="Search open positions">
+                </div>
+            </div>
+        </div>
+
+        <!-- Job Listings -->
+        <div id="job-sections" class="job-sections">
+            <!-- Engineering -->
+            <section class="department-section" data-department="engineering">
+                <div class="department-header">
+                    <h2>Engineering</h2>
+                    <span class="job-count">[13]</span>
+                </div>
+                <div class="job-list">
+                    <article class="job-item" role="article" tabindex="0" data-title="Software Engineer, Android" data-location="Hybrid - Berlin" data-department="engineering" role="article" tabindex="0">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[01]</span>
+                                <h3 class="job-title">Software Engineer, Android</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Software Engineer, Front-End" data-location="Kyiv" data-department="engineering" role="article" tabindex="0">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[02]</span>
+                                <h3 class="job-title">Software Engineer, Front-End</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Kyiv</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Applied Research Scientist" data-location="Hybrid - Berlin" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[03]</span>
+                                <h3 class="job-title">Applied Research Scientist</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Sr. Technical Program Manager, Data" data-location="Hybrid - Germany" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[04]</span>
+                                <h3 class="job-title">Sr. Technical Program Manager, Data</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Germany</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Sr. Technical Program Manager, Growth" data-location="San Francisco" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[05]</span>
+                                <h3 class="job-title">Sr. Technical Program Manager, Growth</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Sr. Technical Program Manager, Website" data-location="San Francisco" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[06]</span>
+                                <h3 class="job-title">Sr. Technical Program Manager, Website</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Software Engineer, Backend" data-location="Remote - US" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[07]</span>
+                                <h3 class="job-title">Software Engineer, Backend</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Remote - US</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Software Engineer, iOS" data-location="Hybrid - Berlin" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[08]</span>
+                                <h3 class="job-title">Software Engineer, iOS</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Staff Software Engineer" data-location="New York City" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[09]</span>
+                                <h3 class="job-title">Staff Software Engineer</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">New York City</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Principal Engineer" data-location="San Francisco" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[10]</span>
+                                <h3 class="job-title">Principal Engineer</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="DevOps Engineer" data-location="Remote - Europe" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[11]</span>
+                                <h3 class="job-title">DevOps Engineer</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Remote - Europe</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Machine Learning Engineer" data-location="Hybrid - San Francisco" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[12]</span>
+                                <h3 class="job-title">Machine Learning Engineer</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Security Engineer" data-location="Remote - US" data-department="engineering">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[13]</span>
+                                <h3 class="job-title">Security Engineer</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Remote - US</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Marketing -->
+            <section class="department-section" data-department="marketing">
+                <div class="department-header">
+                    <h2>Marketing</h2>
+                    <span class="job-count">[06]</span>
+                </div>
+                <div class="job-list">
+                    <article class="job-item" role="article" tabindex="0" data-title="Content Marketing Manager" data-location="Hybrid - Berlin" data-department="marketing">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[01]</span>
+                                <h3 class="job-title">Content Marketing Manager</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Growth Marketing Lead" data-location="Hybrid - Berlin" data-department="marketing">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[02]</span>
+                                <h3 class="job-title">Growth Marketing Lead</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Brand Designer" data-location="New York City" data-department="marketing">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[03]</span>
+                                <h3 class="job-title">Brand Designer</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">New York City</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Social Media Manager" data-location="Hybrid - Berlin" data-department="marketing">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[04]</span>
+                                <h3 class="job-title">Social Media Manager</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="SEO Specialist" data-location="Berlin" data-department="marketing">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[05]</span>
+                                <h3 class="job-title">SEO Specialist</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Marketing Operations Manager" data-location="Warsaw" data-department="marketing">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[06]</span>
+                                <h3 class="job-title">Marketing Operations Manager</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Warsaw</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Product -->
+            <section class="department-section" data-department="product">
+                <div class="department-header">
+                    <h2>Product</h2>
+                    <span class="job-count">[05]</span>
+                </div>
+                <div class="job-list">
+                    <article class="job-item" role="article" tabindex="0" data-title="Senior Product Manager, Engineering Platform" data-location="Hybrid - Berlin" data-department="product">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[01]</span>
+                                <h3 class="job-title">Senior Product Manager, Engineering Platform</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Senior Product Manager, Integration Agents" data-location="Hybrid - Berlin" data-department="product">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[02]</span>
+                                <h3 class="job-title">Senior Product Manager, Integration Agents</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Product Manager, Identity and Privacy Platform" data-location="Hybrid - San Francisco" data-department="product">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[03]</span>
+                                <h3 class="job-title">Product Manager, Identity and Privacy Platform</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Sr. Product Manager, Cross Product Services" data-location="Hybrid - San Francisco" data-department="product">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[04]</span>
+                                <h3 class="job-title">Sr. Product Manager, Cross Product Services</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Sr. Product Manager, Integration Agents" data-location="Hybrid - Warsaw" data-department="product">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[05]</span>
+                                <h3 class="job-title">Sr. Product Manager, Integration Agents</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Warsaw</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Design -->
+            <section class="department-section" data-department="design">
+                <div class="department-header">
+                    <h2>Design</h2>
+                    <span class="job-count">[10]</span>
+                </div>
+                <div class="job-list">
+                    <article class="job-item" role="article" tabindex="0" data-title="Senior Product Design Manager, Growth" data-location="Hybrid - Berlin" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[01]</span>
+                                <h3 class="job-title">Senior Product Design Manager, Growth</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Senior Product Designer" data-location="Hybrid - Berlin" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[02]</span>
+                                <h3 class="job-title">Senior Product Designer</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Berlin</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Senior User Researcher, Agents" data-location="Hybrid - San Francisco" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[03]</span>
+                                <h3 class="job-title">Senior User Researcher, Agents</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Senior User Researcher, Mobile" data-location="Remote, United States" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[04]</span>
+                                <h3 class="job-title">Senior User Researcher, Mobile</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Remote, United States</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Staff Brand Writer" data-location="Hybrid - New York City" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[05]</span>
+                                <h3 class="job-title">Staff Brand Writer</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - New York City</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Staff Motion Designer" data-location="Hybrid - San Francisco" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[06]</span>
+                                <h3 class="job-title">Staff Motion Designer</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Head of Enterprise Design" data-location="Hybrid - San Francisco" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[07]</span>
+                                <h3 class="job-title">Head of Enterprise Design</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Senior Accessibility SME" data-location="Hybrid - San Francisco" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[08]</span>
+                                <h3 class="job-title">Senior Accessibility SME</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - San Francisco</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Senior Visual Designer, Growth" data-location="Hybrid - Kyiv" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[09]</span>
+                                <h3 class="job-title">Senior Visual Designer, Growth</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Hybrid - Kyiv</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="job-item" role="article" tabindex="0" data-title="Staff Web Designer, Growth Acquisition" data-location="Remote - Canada" data-department="design">
+                        <div class="job-content">
+                            <div class="job-title-section">
+                                <span class="job-number" aria-hidden="true">[10]</span>
+                                <h3 class="job-title">Staff Web Designer, Growth Acquisition</h3>
+                            </div>
+                            <div class="job-location-section">
+                                <span class="job-location">Remote - Canada</span>
+                                <svg class="job-arrow" width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true">
+                                    <path d="M6 6L12 12L6 18" stroke="#292827" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <!-- No Results Message -->
+        <div id="no-results" class="no-results" style="display: none;" role="status" aria-live="polite">
+            <p>No positions match your search criteria.</p>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-section-inner">
+                <div class="cta-content">
+                    <h2>Join our journey</h2>
+                    <p>Step into the next stage of your career. Grammarly offers a rare mix of steady profitability, industry-leading innovation, and passionate colleagues. We encourage people of all backgrounds, orientations, and identities to apply.</p>
+                    <button class="cta-button">Explore open roles</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <svg width="160" height="24" viewBox="0 0 160 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <text x="0" y="18" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FCFAF7">SUPERHUMAN</text>
+                    </svg>
+                </div>
+                <p class="footer-tagline">Builders of Superhuman Platform ® apps</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Products</h3>
+                    <ul>
+                        <li><a href="#">Superhuman Go</a></li>
+                        <li><a href="#">Grammarly</a></li>
+                        <li><a href="#">Coda</a></li>
+                        <li><a href="#">Superhuman Mail</a></li>
+                        <li><a href="#">Agent Marketplace</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Trust</a></li>
+                        <li><a href="#">Customer Business Agreement</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">X (Twitter)</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Threads</a></li>
+                        <li><a href="#">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
